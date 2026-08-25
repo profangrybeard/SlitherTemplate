@@ -250,6 +250,24 @@ MonoBehaviour:
   startingSegments: 3
   segmentPrefab: {fileID: 4227866466762295261, guid: 41df4e36f5e6c6745b30c43af16646c5, type: 3}
   collisionDistance: 0.4
+  steerAction:
+    m_Name: Steer
+    m_Type: 0
+    m_ExpectedControlType: Vector2
+    m_Id: d043d12b-1e5e-4747-89e3-974399177140
+    m_Processors: 
+    m_Interactions: 
+    m_SingletonActionBindings:
+    - m_Name: 
+      m_Id: c06ea72f-06b3-4b9b-8029-14959a2aa138
+      m_Path: <Mouse>/position
+      m_Interactions: 
+      m_Processors: 
+      m_Groups: 
+      m_Action: Steer
+      m_Flags: 0
+    m_Flags: 0
+    m_Priority: 0
 --- !u!50 &81832409
 Rigidbody2D:
   serializedVersion: 5
@@ -687,6 +705,24 @@ MonoBehaviour:
   numberOfAISnakes: 3
   spawnAreaMin: {x: -20, y: -15}
   spawnAreaMax: {x: 20, y: 15}
+  restartAction:
+    m_Name: Restart
+    m_Type: 1
+    m_ExpectedControlType: Button
+    m_Id: 61d9cc33-c68f-4fb1-9c71-300060fa0cc4
+    m_Processors: 
+    m_Interactions: 
+    m_SingletonActionBindings:
+    - m_Name: 
+      m_Id: b5040d8a-2645-4271-9ca6-6214cce2b80d
+      m_Path: <Keyboard>/r
+      m_Interactions: 
+      m_Processors: 
+      m_Groups: 
+      m_Action: Restart
+      m_Flags: 0
+    m_Flags: 0
+    m_Priority: 0
 --- !u!4 &824076899
 Transform:
   m_ObjectHideFlags: 0
