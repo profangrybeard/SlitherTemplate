@@ -9,7 +9,7 @@ This guide walks you through setting up the Unity scene and prefabs for the Slit
 
 ## 📋 Prerequisites
 
-1. Unity 6000.6.0f1
+1. Unity 6000.7.1f1
 2. Project opened in Unity Editor
 3. All scripts are in `Assets/Scripts/` folders
 

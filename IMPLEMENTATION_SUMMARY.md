@@ -14,7 +14,7 @@
 - **Materials:** 3 (Player: Green, AI: Red, Food: Yellow), not used by the prefabs; colors are set on each Sprite Renderer (player green, AI orange, food white)
 - **Documentation Files:** 4 (README.md, SETUP_INSTRUCTIONS.md, Assets/Scripts/README.md, LOOPS_AND_LISTS_CONCEPTS.md)
 - **Implementation Time:** ~3 hours
-- **Unity Version:** 6000.6.0f1
+- **Unity Version:** 6000.7.1f1
 - **Render Pipeline:** Built-in 2D
 
 ---
@@ -404,7 +404,7 @@ Counts are from Oct 2026 and will drift as the code changes.
 
 ## 🎯 Next Steps for Instructor
 
-1. **Open project in Unity 6000.6.0f1**
+1. **Open project in Unity 6000.7.1f1**
 2. **Follow SETUP_INSTRUCTIONS.md** (40 minutes)
    - Create tags
    - Build prefabs
