@@ -811,11 +811,11 @@ PlayerSettings:
   activeInputHandler: 1
   windowsGamepadBackendHint: 0
   enableDirectStorage: 0
-  cloudProjectId: ac4ba3c1-ab72-412a-9024-52275e9a7fe7
+  cloudProjectId: 
   framebufferDepthMemorylessMode: 0
   qualitySettingsNames: []
-  projectName: SlitherTemplate 2026-12-30_20-58-12
-  organizationId: unity_f93f6e4380b762b5fe4e
+  projectName: SlitherTemplate
+  organizationId: 
   cloudEnabled: 0
   legacyClampBlendShapeWeights: 0
   hmiLoadingImage: {fileID: 0}
