@@ -17,6 +17,10 @@ https://claude.ai/code/artifact/3480539e-c224-4a43-a2ff-c683f936ab6b
 > removed, Build Settings points at `SlitherTemplate_Base.unity`, and the project opens
 > with zero console warnings. Stayed on Built-In rendering. The notes below are the
 > original plan, kept for reference.
+>
+> **Update, 30 Dec 2026:** upgraded to Unity 6000.7.1f1 (Unity 6.7 LTS). The URP settings
+> from August are removed, since the URP package is not installed here. The project uses
+> Built-In rendering. The URP steps below still apply to a template that installs URP.
 
 ---
 
